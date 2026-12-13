@@ -18,6 +18,7 @@
   <img src="https://img.shields.io/badge/Docker-0b1220?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker">
   <img src="https://img.shields.io/badge/Google_Cloud_Run-0b1220?style=for-the-badge&logo=googlecloud&logoColor=4285F4" alt="Google Cloud Run">
   <a href="https://kairos.huguryildiz.com"><img src="https://img.shields.io/badge/kairos.huguryildiz.com-live-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live"></a>
+  <a href="https://doi.org/10.5281/zenodo.25146550"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25146550.svg" alt="DOI for all KAIROS versions"></a>
 </p>
 
 ---
@@ -157,6 +158,14 @@ When configured, each solve still writes local `out/` files and also uploads the
 JSON/CSV schedule outputs to `gs://<bucket>/<prefix>/`.
 
 ---
+
+## Citation
+
+For reproducibility, cite the version you used. For v1.0.2, use the following reference.
+
+Yıldız, H. U. (2026). *KAIROS: University Course Timetabling with CP-SAT* (v1.0.2) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25146551](https://doi.org/10.5281/zenodo.25146551)
+
+To refer to KAIROS across all versions, use the [project DOI](https://doi.org/10.5281/zenodo.25146550).
 
 ## 📚 Reference
 
